@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travelosia - Keliling Dunia Bersama Kami</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="#beranda" class="logo">✈ Travelosia</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+        <nav class="nav-menu" id="navMenu">
+            <a href="#beranda">Beranda</a>
+            <a href="#destinasi">Destinasi</a>
+            <a href="#keunggulan">Keunggulan</a>
+            <a href="#kontak">Kontak</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="beranda">
+        <div class="hero-content">
+            <h1>Jelajahi Dunia, Satu Perjalanan Sekali Waktu</h1>
+            <p>Dari pantai berpasir putih sampai kota-kota megah, kami siapkan perjalanan impianmu dengan nyaman dan terjangkau.</p>
+            <a href="#destinasi" class="btn">Lihat Destinasi</a>
+        </div>
+    </section>
+
+    <!-- DESTINASI -->
+    <section class="destinasi" id="destinasi">
+        <h2>Destinasi Populer</h2>
+        <p class="subjudul">Pilih benua favoritmu dan temukan paket perjalanan terbaik.</p>
+
+        <div class="filter">
+            <button class="filter-btn active" data-filter="semua">Semua</button>
+            <button class="filter-btn" data-filter="eropa">Eropa</button>
+            <button class="filter-btn" data-filter="asia">Asia</button>
+            <button class="filter-btn" data-filter="amerika">Amerika</button>
+            <button class="filter-btn" data-filter="oseania">Oseania</button>
+        </div>
+
+        <div class="card-grid">
+            <article class="card" data-kategori="eropa">
+                <img src="images/paris.jpg" alt="Menara Eiffel di Paris">
+                <div class="card-body">
+                    <h3>Paris, Prancis</h3>
+                    <p>Menyusuri Sungai Seine, menikmati kafe, dan berfoto di depan Menara Eiffel.</p>
+                    <span class="harga">Rp 18.500.000</span>
+                </div>
+            </article>
+
+            <article class="card" data-kategori="asia">
+                <img src="images/tokyo.jpg" alt="Pemandangan kota Tokyo">
+                <div class="card-body">
+                    <h3>Tokyo, Jepang</h3>
+                    <p>Perpaduan budaya tradisional, kuliner khas, dan teknologi modern dalam satu kota.</p>
+                    <span class="harga">Rp 14.900.000</span>
+                </div>
+            </article>
+
+            <article class="card" data-kategori="eropa">
+                <img src="images/santorini.jpg" alt="Rumah putih di tebing Santorini">
+                <div class="card-body">
+                    <h3>Santorini, Yunani</h3>
+                    <p>Rumah-rumah putih di tebing dan matahari terbenam yang terkenal di seluruh dunia.</p>
+                    <span class="harga">Rp 21.000.000</span>
+                </div>
+            </article>
+
+            <article class="card" data-kategori="amerika">
+                <img src="images/newyork.jpg" alt="Gedung pencakar langit New York">
+                <div class="card-body">
+                    <h3>New York, Amerika Serikat</h3>
+                    <p>Gedung pencakar langit, Central Park, dan pertunjukan Broadway yang ramai setiap malam.</p>
+                    <span class="harga">Rp 24.000.000</span>
+                </div>
+            </article>
+
+            <article class="card" data-kategori="eropa">
+                <img src="images/swiss.jpg" alt="Pegunungan Alpen di Interlaken">
+                <div class="card-body">
+                    <h3>Interlaken, Swiss</h3>
+                    <p>Udara sejuk Pegunungan Alpen, danau jernih, dan jalur hiking dengan pemandangan indah.</p>
+                    <span class="harga">Rp 22.500.000</span>
+                </div>
+            </article>
+
+            <article class="card" data-kategori="oseania">
+                <img src="images/sydney.jpg" alt="Gedung Opera House Sydney">
+                <div class="card-body">
+                    <h3>Sydney, Australia</h3>
+                    <p>Opera House, jembatan pelabuhan, dan pantai kota yang cocok untuk liburan musim panas.</p>
+                    <span class="harga">Rp 19.800.000</span>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- KEUNGGULAN -->
+    <section class="keunggulan" id="keunggulan">
+        <h2>Kenapa Travelosia?</h2>
+        <div class="feature-grid">
+            <div class="feature">
+                <h3>🌍 Destinasi Luas</h3>
+                <p>Puluhan kota di berbagai benua siap kamu kunjungi.</p>
+            </div>
+            <div class="feature">
+                <h3>💰 Harga Transparan</h3>
+                <p>Semua biaya dijelaskan di awal, tanpa biaya tersembunyi.</p>
+            </div>
+            <div class="feature">
+                <h3>🧭 Pemandu Berpengalaman</h3>
+                <p>Ditemani pemandu lokal yang paham tempat terbaik di tiap kota.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER / KONTAK -->
+    <footer class="footer" id="kontak">
+        <h2>Hubungi Kami</h2>
+        <p>Email: halo@travelosia.id</p>
+        <p class="copy">&copy; 2026 Travelosia. Dibuat oleh (Farel Pratama Putra Wibowo [252410102072]). Foto: Unsplash.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
