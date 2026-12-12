@@ -1,10 +1,10 @@
 # Travelosia - Slicing Website Landing Page
 
-**Nama:** ...
+**Nama:** Farel Pratama Putra Wibowo
 **NIM:** 252410102072
-**Kelas:** ...
+**Kelas:** B
 
-🔗 **Demo:** (tempel link GitHub Pages di sini)
+🔗 **Demo:** (https://farelpratama3036.github.io/travelosia-slicing/)
 
 ## Tentang Website
 
